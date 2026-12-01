@@ -1,0 +1,9 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="103.079" height="18.5311" viewBox="0 0 103.079 18.5311" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="game-board">
+<path id="Vector" d="M13.6088 0.868644H86.5749L102.21 17.6624H0.86865L13.6088 0.868644Z" fill="#C4A5F5" stroke-width="1.73729" stroke-linejoin="round" stroke="#141526"/>
+<path id="Vector_2" d="M15.9251 13.0297L22.2952 5.50142H80.2048L87.7331 13.0297H33.298" stroke-width="5.21186" stroke-linejoin="round" stroke="#FFF2DA"/>
+<path id="Vector_3" d="M30.4025 2.60594L28.0862 8.3969M43.7218 2.60594L42.5636 8.3969M57.041 2.60594L57.6201 8.3969M70.9393 2.60594L72.6766 8.3969M77.3093 10.1342L79.6257 15.9251M63.411 10.1342L64.5692 15.9251M49.5127 10.1342V15.9251M35.6144 10.1342L33.8771 15.9251" stroke-width="1.15819" stroke="#141526"/>
+<path id="Vector_4" d="M17.0833 11.2924L18.8206 7.23872C15.9251 3.76414 21.137 1.44775 22.8743 3.76414C24.0325 4.92233 23.4534 6.65962 22.2952 7.23872L24.6116 11.2924H17.0833Z" fill="#F47D6C" stroke-width="1.44774" stroke-linejoin="round" stroke="#141526"/>
+<path id="Vector_5" d="M74.9929 11.8715L76.7302 7.8178C74.4139 5.50142 75.572 2.60594 77.8884 2.60594C80.7839 2.60594 81.9421 6.08051 79.6257 7.8178L81.9421 11.8715H74.9929Z" fill="#FFD000" stroke-width="1.44774" stroke-linejoin="round" stroke="#141526"/>
+</g>
+</svg>

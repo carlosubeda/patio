@@ -1,0 +1,9 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="89" height="16" viewBox="0 0 89 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="game-board">
+<path id="Vector" d="M11.75 0.75H74.75L88.25 15.25H0.750005L11.75 0.75Z" fill="#C4A5F5" stroke-width="1.5" stroke-linejoin="round" stroke="#141526"/>
+<path id="Vector_2" d="M13.75 11.25L19.25 4.75H69.25L75.75 11.25H28.75" stroke-width="4.5" stroke-linejoin="round" stroke="#FFF2DA"/>
+<path id="Vector_3" d="M26.25 2.25L24.25 7.25M37.75 2.25L36.75 7.25M49.25 2.25L49.75 7.25M61.25 2.25L62.75 7.25M66.75 8.75L68.75 13.75M54.75 8.75L55.75 13.75M42.75 8.75V13.75M30.75 8.75L29.25 13.75" stroke="#141526"/>
+<path id="Vector_4" d="M14.75 9.75001L16.25 6.25001C13.75 3.25001 18.25 1.25001 19.75 3.25001C20.75 4.25001 20.25 5.75001 19.25 6.25001L21.25 9.75001H14.75Z" fill="#F47D6C" stroke-width="1.25" stroke-linejoin="round" stroke="#141526"/>
+<path id="Vector_5" d="M64.75 10.25L66.25 6.75C64.25 4.75 65.25 2.25 67.25 2.25C69.75 2.25 70.75 5.25 68.75 6.75L70.75 10.25H64.75Z" fill="#FFD000" stroke-width="1.25" stroke-linejoin="round" stroke="#141526"/>
+</g>
+</svg>
